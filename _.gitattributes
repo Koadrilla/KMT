@@ -1,0 +1,8 @@
+# KMT.bat MUST keep Windows (CRLF) line endings or labels and goto can break.
+# "-text" stops Git from converting them, so the file is stored and served as CRLF.
+*.bat -text
+*.cmd -text
+
+# Everything else normal
+*.md  text eol=lf
+LICENSE text eol=lf

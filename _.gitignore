@@ -1,0 +1,10 @@
+# Local files that should never be committed
+vt.key
+accepted
+kmt_engine.ps1
+*.key
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
