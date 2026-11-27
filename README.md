@@ -16,8 +16,8 @@ Made by **[Koadrilla](https://github.com/Koadrilla)** - project page: <https://g
       |_|\_\|_|  |_| |_|
 ```
 
-> Add your own screenshot here: save it as `screenshot.png` and uncomment the line below.
->
+><img width="773" height="633" alt="Screenshot" src="https://github.com/user-attachments/assets/80cfcc2a-f460-40ee-ae65-b17b149aaa17" />
+
 > <!-- ![KMT screenshot](screenshot.png) -->
 
 ---
