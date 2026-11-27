@@ -8,13 +8,7 @@ A red-themed, menu-driven toolkit for **recon, networking, system checks and eve
 
 Made by **[Koadrilla](https://github.com/Koadrilla)** - project page: <https://github.com/Koadrilla/KMT>
 
-```
-       _  __ __  __ _____
-      | |/ /|  \/  |_   _|
-      | ' / | |\/| | | |
-      | . \ | |  | | | |
-      |_|\_\|_|  |_| |_|
-```
+
 
 ><img width="773" height="633" alt="Screenshot" src="https://github.com/user-attachments/assets/80cfcc2a-f460-40ee-ae65-b17b149aaa17" />
 
